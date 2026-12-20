@@ -1,0 +1,41 @@
+{
+  "author": "Larone Ankri",
+  "bin": {
+    "supabase-rls-auditor": "dist/cli.js"
+  },
+  "description": "Static auditor that flags Supabase tables without Row Level Security or policies in your SQL migrations.",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "supabase",
+    "postgres",
+    "postgresql",
+    "row-level-security",
+    "rls",
+    "security",
+    "cli",
+    "migrations"
+  ],
+  "license": "MIT",
+  "main": "dist/audit.js",
+  "name": "supabase-rls-auditor",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/cli.js",
+    "test": "npm run build && node --test \"test/*.test.mjs\""
+  },
+  "type": "module",
+  "types": "dist/audit.d.ts",
+  "version": "1.0.0"
+}
